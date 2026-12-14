@@ -371,6 +371,7 @@
             <span class="list active" data-engine="google">Google</span>
             <span class="list" data-engine="sogou">搜狗翻译</span>
             <span class="list" data-engine="gtranslate">谷歌翻译</span>
+            <span class="list" data-engine="domin">域名注册</span>
             <span class="list" data-engine="chain">链上查询</span>
           </div>
           <div class="search-box">
@@ -877,6 +878,13 @@
                  + encodeURIComponent(q) + '&op=translate';
           }
         },
+        domin: {
+          placeholder: '域名注册查询',
+          getUrl: function (q) {
+            return 'https://www.cloudflare.com/domains/search?q='
+                 + encodeURIComponent(q) ;
+          }
+        },
         // ====新增链上查询配置====
         chain: {
           placeholder: '输入TRON钱包地址进行链上查询',
@@ -921,4 +929,3 @@
 </body>
 </html>
 <!-- （注：内容由AI生成） -->
-s
